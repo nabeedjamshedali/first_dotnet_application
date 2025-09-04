@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "first_dotnet_application.Controllers.HomeController",
+    "Method": "Index",
+    "RelativePath": "api/Home",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "first_dotnet_application.Controllers.HomeController",
+    "Method": "GetAllStudents",
+    "RelativePath": "api/Home/students",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "first_dotnet_application.Controllers.HomeController",
+    "Method": "GetStudentById",
+    "RelativePath": "api/Home/students/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

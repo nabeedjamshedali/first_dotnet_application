@@ -1,0 +1,106 @@
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\appsettings.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.staticwebassets.endpoints.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.exe
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.deps.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.runtimeconfig.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.dll
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.pdb
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.AssemblyInfo.cs
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\scopedcss\bundle\first_dotnet_application.styles.css
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_do.EF966403.Up2Date
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.dll
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\refint\first_dotnet_application.dll
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.pdb
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.genruntimeconfig.cache
+C:\Users\DELL\source\repos\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\ref\first_dotnet_application.dll
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\appsettings.Development.json
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\appsettings.json
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.staticwebassets.endpoints.json
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.exe
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.deps.json
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.runtimeconfig.json
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.dll
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.pdb
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.csproj.AssemblyReference.cache
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.GeneratedMSBuildEditorConfig.editorconfig
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.AssemblyInfoInputs.cache
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.AssemblyInfo.cs
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.csproj.CoreCompileInputs.cache
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.MvcApplicationPartsAssemblyInfo.cs
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.MvcApplicationPartsAssemblyInfo.cache
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\scopedcss\bundle\first_dotnet_application.styles.css
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.json
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.development.json
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_do.EF966403.Up2Date
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.dll
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\refint\first_dotnet_application.dll
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.pdb
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.genruntimeconfig.cache
+D:\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\ref\first_dotnet_application.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\appsettings.Development.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\appsettings.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.staticwebassets.endpoints.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.exe
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.deps.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.runtimeconfig.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\first_dotnet_application.pdb
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.csproj.AssemblyReference.cache
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.GeneratedMSBuildEditorConfig.editorconfig
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.AssemblyInfoInputs.cache
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.AssemblyInfo.cs
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.csproj.CoreCompileInputs.cache
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.MvcApplicationPartsAssemblyInfo.cs
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.MvcApplicationPartsAssemblyInfo.cache
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\scopedcss\bundle\first_dotnet_application.styles.css
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.development.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_do.EF966403.Up2Date
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\refint\first_dotnet_application.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.pdb
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\first_dotnet_application.genruntimeconfig.cache
+D:\asp.net core\first_dotnet_application\first_dotnet_application\obj\Debug\net8.0\ref\first_dotnet_application.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\asp.net core\first_dotnet_application\first_dotnet_application\bin\Debug\net8.0\Npgsql.dll
